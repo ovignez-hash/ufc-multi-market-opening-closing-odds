@@ -132,6 +132,8 @@ The figures of the listing and of its README — fights year by year, results, p
 - **Sample**: free to explore and evaluate.
 - **Full dataset**: Single commercial user. Use the data as you wish, including the models, predictions and products you sell. Redistribution and resale of the files, or of the raw data in another format, are not permitted.
 
+**Free access is limited to this public sample. Custom extracts are paid services.**
+
 A question before buying: contact@oliviersportsdata.com
 
 ---
