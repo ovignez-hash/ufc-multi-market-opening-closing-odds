@@ -4,7 +4,7 @@
 
 Most UFC odds files give you one closing price per fight. The full dataset puts **the opening line and the closing prices of seven sportsbooks side by side, fight by fight**: Betcris, Heritage, BetOnline, Bovada, BetAnything, William Hill and Everygame. Moneyline and total rounds, **each book with its own line**, in American and decimal odds, plus **the public betting split**, **four prop markets from May 2020** and **the official result with the fight stats of both fighters**.
 
-→ **[Get the full dataset](https://sportsdataolivier.gumroad.com/l/iiyon?utm_source=github&utm_medium=dataset&utm_campaign=ufc_oc&utm_content=hero)** — 4,249 fights, 14 January 2018 to 20 June 2026 · also on [Whop](https://whop.com/oliviersportsdata/ufc-opening-closing-odds-7-books-props-fight-stats-2018-2026/?utm_source=github&utm_medium=dataset&utm_campaign=ufc_oc&utm_content=whop_hero)
+→ **[Get the full dataset on Whop](https://whop.com/oliviersportsdata/ufc-opening-closing-odds-7-books-props-fight-stats-2018-2026/?utm_source=github&utm_medium=dataset&utm_campaign=ufc_oc&utm_content=whop_hero)** — 4,249 fights, 14 January 2018 to 20 June 2026 · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/iiyon?utm_source=github&utm_medium=dataset&utm_campaign=ufc_oc&utm_content=hero)
 
 This repository holds the sample (`sample/`) and the *Verify before you buy* notebook (`UFC_Verify_Before_You_Buy.ipynb`, results shown). The sample is cut from the full file: the same 228 columns, the rows copied byte for byte.
 
@@ -123,7 +123,7 @@ The figures of the listing and of its README — fights year by year, results, p
 | Columns | 228 | 228 |
 | Files | 1 CSV + README | 1 CSV + README |
 
-→ **[Get the full dataset on Gumroad](https://sportsdataolivier.gumroad.com/l/iiyon?utm_source=github&utm_medium=dataset&utm_campaign=ufc_oc&utm_content=footer)** · also on [Whop](https://whop.com/oliviersportsdata/ufc-opening-closing-odds-7-books-props-fight-stats-2018-2026/?utm_source=github&utm_medium=dataset&utm_campaign=ufc_oc&utm_content=whop_footer)
+→ **[Get the full dataset on Whop](https://whop.com/oliviersportsdata/ufc-opening-closing-odds-7-books-props-fight-stats-2018-2026/?utm_source=github&utm_medium=dataset&utm_campaign=ufc_oc&utm_content=whop_footer)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/iiyon?utm_source=github&utm_medium=dataset&utm_campaign=ufc_oc&utm_content=footer)
 
 ---
 
