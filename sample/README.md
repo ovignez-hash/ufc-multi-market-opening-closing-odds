@@ -271,6 +271,6 @@ Sportsbooks in the props, by number of markets quoted: FanDuel, DraftKings, BetR
 
 Single commercial user. Use the data as you wish, including the models, predictions and products you sell. Redistribution and resale of the files, or of the raw data in another format, are not permitted.
 
-A question before buying: contact@oliviersportsdata.com
+A question or a custom sample: contact@oliviersportsdata.com
 
 *Olivier Sports Data — From Chicken Area 🐔*
